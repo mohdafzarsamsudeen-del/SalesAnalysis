@@ -1,0 +1,13 @@
+# Visual Studio / .NET build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Runtime logs
+Logs/
+logs/
+*.log
+
